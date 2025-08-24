@@ -1,0 +1,86 @@
+.chat-screen {
+    background-color: #abc1d1;
+}
+
+.chattings-pasue {
+    background-color: #abc1d1;
+}
+
+.chattings-status-bar {
+    position: fixed;
+}
+
+.fa-bars {
+    padding: 0px 10px;
+}
+
+.chat-nowmom {
+    display: flex;
+    justify-content: center;
+}
+
+.chat-now {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: lighter;
+    height: 30px;
+    width: 200px;
+    border-radius: 20px;
+    background-color: rgba(137, 135, 135, 0.5);
+}
+
+
+.chat-talk__profile__img img {
+    height: 65px;
+    width: 65px;
+    border-radius: 25px;
+    position: absolute;
+    top: 0px;
+}
+.chat-talk__partner {
+    margin: 20px 0px 0px 20px;
+    position: relative;
+}
+
+.chat-talk__profile__content {
+    padding: 5px 0px 0px 80px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+.chat-talk__profile__content__word {
+    display: flex;
+    padding: 20px 0px;
+}
+.bulloon {
+    background-color: white;
+    font-size: 25px;
+    padding: 10px 15px;
+    border-radius: 15px;
+    border-top-left-radius: 0px;
+}
+.bulloon-me {
+    background-color: #e9e32c;
+    font-size: 25px;
+    padding: 10px 15px;
+    border-radius: 15px;
+    border-top-right-radius: 0px;
+}
+.chat-talk__profile__content__word span {
+    margin-left:5px;
+    margin-top: 30px;
+    opacity: 0.7;
+}
+
+.chat-talk__profile__content__word__me {
+    display: flex;
+    justify-content: end;
+}
+.chat-talk__profile__content__word__me span {
+    margin-right:5px;
+    margin-top: 30px;
+    font-size: 20px;
+    opacity: 0.7;
+}

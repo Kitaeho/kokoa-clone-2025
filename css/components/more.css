@@ -1,0 +1,102 @@
+.suggestions-bar {
+    margin: 0px 30px;
+    margin-top: 50px;
+    border-top: 1px solid rgba(0, 0, 0, 0.5);
+    padding-top:30px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+
+
+.more-information__icon__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: tomato;
+    position: absolute;
+    right: 30px;
+    top: -5px;
+}
+
+
+
+.more-information-box {
+    padding: 0px 20px;
+}
+.more-information__icons__column {
+    margin-top: 50px;
+    padding: 0px 10px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.more-information__icon {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 40px;
+    box-sizing: border-box;
+}
+
+.more-information__icon span {
+    font-size: 20px;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+
+.suggestions-icons-box {
+    padding: 0px 20px;
+    margin: 40px 0px;
+}
+.suggestions-icons-box__row {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.suggestions-icons-box__row__icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+    box-sizing: border-box;
+}
+.suggestions-icons-box__row__icon img {
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+}
+.suggestions-icons-box__row__icon span {
+    margin-top: 10px;
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+.more-profile__numberbox {
+    display: flex;
+    align-items: center;
+    margin: 10px 0px;
+}
+.more-profile__number {
+    font-size: 20px;
+    opacity: 0.6;
+}
+.fa-circle-exclamation {
+    color: red;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+
+.component__impormation {
+    position: relative;
+}
+.more-profile__btn {
+    position: absolute;
+    right: 15px;
+    font-size: 50px;
+}

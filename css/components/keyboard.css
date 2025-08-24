@@ -1,0 +1,31 @@
+.chat-keyboard {
+    position: fixed;
+    bottom: 0;
+    height: 40%;
+    width: 100%;
+    background-color: white;
+}
+
+.chat-keyboard__options {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.chat-keyboard__options__input input {
+    margin-top: 20px;
+    font-size: 25px;
+    padding: 0px 20px;
+    box-sizing: border-box;
+    height: 50px;
+    width: 500px;
+    border-radius: 30px;
+    border: 1px solid black;
+}
+
+.chat-keyboard__options__input button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e9e32c;
+}

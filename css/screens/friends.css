@@ -1,0 +1,68 @@
+.friends-display-link {
+    text-align: center;
+    display: block;
+    background-color: #fafafa;
+    padding: 15px 0px;
+}
+
+
+#friends-display-link i {
+    color: rgba(0,0,0,0.3);
+}
+
+.component__impormation {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.user-component {
+    padding: 0px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.avatar {
+    height: 90px;
+    width: 90px;
+    border-radius: 30px;
+}
+.avatar__mini {
+    height: 70px;
+    width: 70px;
+    border-radius: 23px;
+}
+.component__name {
+    margin-left: 20px;
+    font-size: 35px;
+    font-weight:600;
+}
+.component__name__mini {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+    font-size: 25px;
+    font-weight:400;
+}
+
+
+.status-box {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 15px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.5);
+    opacity: 0.5;
+}
+
+.component__impormation__channelnumber {
+    opacity: 0.5;
+    font-size: 20px;
+}
+

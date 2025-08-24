@@ -1,0 +1,160 @@
+.find-main {
+    padding: 0px 20px;
+}
+.find-icons {
+    margin-top: 45px;
+    padding: 0px 15px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.find-icons__icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.find-icons__icon span {
+    padding: 25px 0px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+.screen-header__dot{
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: tomato;
+    position: absolute;
+    right: 18px;
+    top: 10px;
+}
+
+
+.find-recommends-friends__bar {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 15px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.5);
+    opacity: 0.5;
+    font-size: 20px;
+}
+.find-recommends-friends__box {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.find-recommends-friends__box span {
+    font-size: 20px;
+    opacity: 0.5;
+}
+
+
+
+.find-openchat__bar {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 15px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.5);
+    opacity: 0.5;
+    font-size: 20px;
+}
+
+.find-openchat__box__content {
+    height: 160px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.find-openchat__box__content__title {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.find-openchat__box__content__title span:first-child {
+    font-size: 30px;
+}
+.find-openchat__box__content__title span:nth-child(2) {
+    font-size: 25px;
+    opacity: 0.5;
+}
+
+.find-openchat__box__content__profile {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.find-openchat__box__content__profile img {
+    height: 30px;
+    width: 30px;
+    border-radius: 5px;
+}
+.find-openchat__box__content__profile span {
+    opacity: 0.5;
+}
+.find-openchat__box__content__profile {
+    display: flex;
+    justify-content: space-between;
+}
+.active {
+    height: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    margin-left: 10px;
+    padding: 0px 10px;
+    border-left: 1px solid rgba(0, 0, 0, 0.5);
+    color: fuchsia;
+}
+
+
+.find-openchat__box__content__img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    position: relative;
+}
+
+.find-openchat__box__content__img img{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.img__heartbox {
+    height: 35px;
+    width: 90px;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    padding: 0px 10px;
+    box-sizing: border-box;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}

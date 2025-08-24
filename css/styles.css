@@ -1,0 +1,22 @@
+@import "reset.css";
+@import "screens/login.css";
+@import "screens/settings.css";
+@import "screens/chattings.css";
+
+@import "components/status-bar.css";
+@import "components/nav-bar.css";
+@import "components/screen-header.css";
+@import "components/chat.css";
+@import "components/find.css";
+@import "components/more.css";
+@import "components/keyboard.css";
+
+@import "screens/friends.css";
+
+body {
+    font-family: system-ui;
+    height: 500vh;
+}
+
+
+

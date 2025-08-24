@@ -1,0 +1,57 @@
+.statusnumber {
+    background-color: tomato;
+    display: block;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    position: absolute;
+    right: 2px;
+}
+
+.user-chats {
+    padding: 0px 20px;
+}
+
+.user-chats__partner {
+    position: relative;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.partner__avatar {
+    height: 95px;
+    width: 95px;
+    border-radius: 40px;
+}
+
+.user-chats__partner__name {
+    position: absolute;
+    left: 110px;
+}
+.user-chats__partner__name span {
+    font-size: 25px;
+    font-weight: 500;
+}
+.user-chats__partner__name h1 {
+    margin-top: 15px;
+    opacity: 0.6;
+}
+
+.user-chats__partner__status {
+    position: relative;
+}
+.user-chats__partner__status h1 {
+    margin-bottom: 10px;
+    opacity: 0.6;
+}
+.user-chats__partner__status span {
+    font-size: 15px;
+}
